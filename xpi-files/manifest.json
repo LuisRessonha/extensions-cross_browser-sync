@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23T03:05:09.071Z",
+  "updatedAt": "2026-11-30T03:03:51.471Z",
   "extensions": {
     "bitwarden": {
       "key": "bitwarden",
@@ -21,15 +21,15 @@
       "name": "uBlock Origin Lite",
       "fileName": "ublock-origin-lite.xpi",
       "xpiFile": "xpi-files/ublock-origin-lite.xpi",
-      "version": "2026.1122.1948",
+      "version": "2026.1127.1828",
       "chromiumId": "ddkjiahejlhfcafbddmgiahcphecmpfh",
       "firefoxId": "uBOLiteRedux@raymondhill.net",
       "firefoxSlug": "ublock-origin-lite",
-      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5291589/ublock_origin_lite-2026.1122.1948.xpi",
-      "sha256": "49839fe83ce6534aee9af793149f1f7614dcceea374fea6945fca5d5e04c6567",
-      "amoHash": "sha256:49839fe83ce6534aee9af793149f1f7614dcceea374fea6945fca5d5e04c6567",
-      "sizeBytes": 9446325,
-      "updatedAt": "2026-11-23T03:05:07.063Z"
+      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5317539/ublock_origin_lite-2026.1127.1828.xpi",
+      "sha256": "05e7f89aae0d09e1a84d0db44fc6c252a941e6f7e840f6a27e60e03a1609ee49",
+      "amoHash": "sha256:05e7f89aae0d09e1a84d0db44fc6c252a941e6f7e840f6a27e60e03a1609ee49",
+      "sizeBytes": 9451535,
+      "updatedAt": "2026-11-30T03:03:50.509Z"
     },
     "udemy": {
       "key": "udemy",
@@ -141,15 +141,15 @@
       "name": "Knockoff - Amazon Shopping Filter",
       "fileName": "knockoff.xpi",
       "xpiFile": "xpi-files/knockoff.xpi",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "chromiumId": "pjgickchbiikhdfpmecaabkphmofpdce",
       "firefoxId": "knockoff@knockoff.shopping",
       "firefoxSlug": "knockoff-amazon-brand-filter",
-      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5252636/knockoff_amazon_brand_filter-1.7.0.xpi",
-      "sha256": "74ac4d7f5a9b2fb5b42127e0a420d01b1f0254069a57e0cc0431916bb3671fae",
-      "amoHash": "sha256:74ac4d7f5a9b2fb5b42127e0a420d01b1f0254069a57e0cc0431916bb3671fae",
-      "sizeBytes": 324665,
-      "updatedAt": "2026-11-23T03:05:09.071Z"
+      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5313891/knockoff_amazon_brand_filter-1.7.1.xpi",
+      "sha256": "ba28b3b35725c84d95f0096a34fb5b0d4937d3abed2530f95426d24a56f2e6a3",
+      "amoHash": "sha256:ba28b3b35725c84d95f0096a34fb5b0d4937d3abed2530f95426d24a56f2e6a3",
+      "sizeBytes": 326683,
+      "updatedAt": "2026-11-30T03:03:51.471Z"
     }
   }
 }
