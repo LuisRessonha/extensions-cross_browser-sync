@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-11-30T03:03:51.471Z",
+  "updatedAt": "2026-12-14T03:04:36.731Z",
   "extensions": {
     "bitwarden": {
       "key": "bitwarden",
       "name": "Bitwarden Password Manager",
       "fileName": "bitwarden.xpi",
       "xpiFile": "xpi-files/bitwarden.xpi",
-      "version": "2026.11.0",
+      "version": "2026.11.1",
       "chromiumId": "nngceckbapebfimnlniiiahkandclblb",
       "firefoxId": "{446900e4-71c2-419f-a6a7-df9c091e268b}",
       "firefoxSlug": "bitwarden-password-manager",
-      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5278513/bitwarden_password_manager-2026.11.0.xpi",
-      "sha256": "607d6433d9de151a4c51135ad9e70882460d0e0493a9b585f15a9848d5f10b97",
-      "amoHash": "sha256:607d6433d9de151a4c51135ad9e70882460d0e0493a9b585f15a9848d5f10b97",
-      "sizeBytes": 28129360,
-      "updatedAt": "2026-11-23T03:05:06.261Z"
+      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5382183/bitwarden_password_manager-2026.11.1.xpi",
+      "sha256": "ef8bf79f0deb003ff4b1a888327e4dc5122d4e6f8cc14e4920e8246266c815ee",
+      "amoHash": "sha256:ef8bf79f0deb003ff4b1a888327e4dc5122d4e6f8cc14e4920e8246266c815ee",
+      "sizeBytes": 28734565,
+      "updatedAt": "2026-12-14T03:04:34.018Z"
     },
     "ublock-origin-lite": {
       "key": "ublock-origin-lite",
       "name": "uBlock Origin Lite",
       "fileName": "ublock-origin-lite.xpi",
       "xpiFile": "xpi-files/ublock-origin-lite.xpi",
-      "version": "2026.1127.1828",
+      "version": "2026.1210.1510",
       "chromiumId": "ddkjiahejlhfcafbddmgiahcphecmpfh",
       "firefoxId": "uBOLiteRedux@raymondhill.net",
       "firefoxSlug": "ublock-origin-lite",
-      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5317539/ublock_origin_lite-2026.1127.1828.xpi",
-      "sha256": "05e7f89aae0d09e1a84d0db44fc6c252a941e6f7e840f6a27e60e03a1609ee49",
-      "amoHash": "sha256:05e7f89aae0d09e1a84d0db44fc6c252a941e6f7e840f6a27e60e03a1609ee49",
-      "sizeBytes": 9451535,
-      "updatedAt": "2026-11-30T03:03:50.509Z"
+      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5381910/ublock_origin_lite-2026.1210.1510.xpi",
+      "sha256": "e57b8d6e6d939ab7dc4645a17721e23172c24e248dc0e4681767f4bff10c98db",
+      "amoHash": "sha256:e57b8d6e6d939ab7dc4645a17721e23172c24e248dc0e4681767f4bff10c98db",
+      "sizeBytes": 9661705,
+      "updatedAt": "2026-12-14T03:04:34.913Z"
     },
     "udemy": {
       "key": "udemy",
@@ -126,30 +126,30 @@
       "name": "Udemy Watcher",
       "fileName": "udemy-watcher.xpi",
       "xpiFile": "xpi-files/udemy-watcher.xpi",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "chromiumId": "pnhffcbmfokemolmmdfdagcfmpibkabp",
       "firefoxId": "{8dbdb4cd-15d0-4302-ac56-9a91c9a9e047}",
       "firefoxSlug": "udemy-watcher",
-      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5268240/udemy_watcher-3.0.0.xpi",
-      "sha256": "237cc7b3dbbc905dfc7cb10209cbf074bfdcfde36ac7fbd4978bebcee8736a73",
-      "amoHash": "sha256:237cc7b3dbbc905dfc7cb10209cbf074bfdcfde36ac7fbd4978bebcee8736a73",
-      "sizeBytes": 39495,
-      "updatedAt": "2026-11-23T03:05:08.847Z"
+      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5332420/udemy_watcher-3.0.1.xpi",
+      "sha256": "d35154e9181cbd46c825cea7f9985f88131da0e1f3f4042c1bb18305383ffef1",
+      "amoHash": "sha256:d35154e9181cbd46c825cea7f9985f88131da0e1f3f4042c1bb18305383ffef1",
+      "sizeBytes": 60452,
+      "updatedAt": "2026-12-14T03:04:36.548Z"
     },
     "knockoff": {
       "key": "knockoff",
       "name": "Knockoff - Amazon Shopping Filter",
       "fileName": "knockoff.xpi",
       "xpiFile": "xpi-files/knockoff.xpi",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "chromiumId": "pjgickchbiikhdfpmecaabkphmofpdce",
       "firefoxId": "knockoff@knockoff.shopping",
       "firefoxSlug": "knockoff-amazon-brand-filter",
-      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5313891/knockoff_amazon_brand_filter-1.7.1.xpi",
-      "sha256": "ba28b3b35725c84d95f0096a34fb5b0d4937d3abed2530f95426d24a56f2e6a3",
-      "amoHash": "sha256:ba28b3b35725c84d95f0096a34fb5b0d4937d3abed2530f95426d24a56f2e6a3",
-      "sizeBytes": 326683,
-      "updatedAt": "2026-11-30T03:03:51.471Z"
+      "downloadUrl": "https://addons.mozilla.org/firefox/downloads/file/5359592/knockoff_amazon_brand_filter-1.7.2.xpi",
+      "sha256": "531d7dd7336687380e23693c2dbad48fb0aa4fa2165a9876582251608d37c360",
+      "amoHash": "sha256:531d7dd7336687380e23693c2dbad48fb0aa4fa2165a9876582251608d37c360",
+      "sizeBytes": 328200,
+      "updatedAt": "2026-12-14T03:04:36.731Z"
     }
   }
 }
